@@ -14,8 +14,10 @@ da_node_version = "14.21.3"  # Affects compatibility with packages that specify 
 # Enable Yarn instead of NPM for dependency resolution
 da_use_yarn = 0             # Set to 1 if your project uses Yarn's resolution algorithm (relevant for monorepos)
 
-# Allow processing of manifest files inside node_modules folders
-da_allow_node_modules_processing = 0  # Set to 1 to process nested package.json files (increases scan time)
+# Allow processing of manifest files inside node_modules folders: set to 1 to recursively traverse node_modules, detect
+# nested package.json files, and extract dependency data directly instead of using registry APIs; this is used only when
+# no lock file (package-lock.json, yarn.lock) is present
+da_allow_node_modules_processing = 0
 
 # Lock file handling
 # If 0, uses lock files (package-lock.json/yarn.lock/pnpm-lock.yaml) when available
