@@ -21,7 +21,7 @@ This directory contains a sample configuration file for Java, Scala, and Kotlin 
 - `da_ds_runtime_dependencies`: Process dependencies marked as <scope>runtime</scope> or default compile scope
 - `da_ds_library_dependencies`: Process SBT/Scala libraryDependencies
 - `da_ds_framework`: Process Framework dependencies in SBT/Scala projects
-- `da_ds_classpath_dependencies`: Process Dependencies added directly to classpath rather than declared in POM
+- `da_ds_classpath_dependencies`: Process Gradle classpath dependencies (e.g., dependencies declared in buildscript or classpath configurations)
 - `da_ds_test_dependencies`: Process Dependencies marked as <scope>test</scope> (JUnit, TestNG, Mockito)
 - `da_ds_optional_dependencies`: Process Dependencies marked with <optional>true</optional>
 
