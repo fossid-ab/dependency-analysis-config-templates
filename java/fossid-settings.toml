@@ -17,7 +17,7 @@ da_ds_provided_dependencies = 0     # Dependencies marked as <scope>provided</sc
 da_ds_runtime_dependencies = 1      # Dependencies marked as <scope>runtime</scope> or default compile scope
 da_ds_library_dependencies = 0      # SBT/Scala libraryDependencies
 da_ds_framework = 0                 # Framework dependencies in SBT/Scala projects
-da_ds_classpath_dependencies = 0    # Dependencies added directly to classpath rather than declared in POM
+da_ds_classpath_dependencies = 0    # Gradle classpath dependencies (e.g., dependencies declared in buildscript or classpath configurations)
 da_ds_test_dependencies = 0         # Dependencies marked as <scope>test</scope> (JUnit, TestNG, Mockito)
 da_ds_optional_dependencies = 0     # Dependencies marked with <optional>true</optional>
 
