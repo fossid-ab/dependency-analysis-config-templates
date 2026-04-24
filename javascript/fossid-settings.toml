@@ -16,7 +16,7 @@ da_use_yarn = 0             # Set to 1 if your project uses Yarn's resolution al
 
 # Allow processing of manifest files inside node_modules folders: Set to 1 to recursively scan node_modules for nested
 # package.json files and extract dependency data directly, instead of using registry APIs. This applies only when no
-# lock file is present. If package-lock.json or yarn.lock exists, the lock file takes precedence.
+# root manifest exists. If a package.json, package-lock.json or yarn.lock is present, it takes precedence.
 da_allow_node_modules_processing = 0
 
 # Lock file handling
